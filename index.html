@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sarkis</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#172A46] text-white">
+<div class="max-w-6xl mx-auto px-4">
+<header class="flex flex-wrap items-center justify-between py-5 border-b border-sky-400">
+    <p class="font-bold text-xl">Portfolio - Sarkis</p>
+    <input type="checkbox" id="menu-knop" class="peer sr-only">
+    <label for="menu-knop" class="md:hidden cursor-pointer border rounded-lg px-3 py-2 peer-focus-visible:outline-2">Menu</label>
+    <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="flex flex-col md:flex-row gap-2"><li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-bold">Home</a></li>
+<li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-800">Portfolio</a></li>
+<li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-800">Project</a></li>
+<li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-800">Contact</a></li></ul>
+    </nav>
+</header>
+<main class="py-8"><section class="rounded-lg bg-[url(images/sfeerbeeld_it_1.jpg)] bg-cover bg-center bg-gray-700 bg-blend-multiply text-center px-6 py-16 mb-6">
+<h1 class="text-4xl font-bold mb-3">Welkom op mijn portfolio</h1>
+<p class="mb-5">Ik ben student en leer graag meer over IT en netwerken.</p>
+<a href="portfolio.html" class="inline-block bg-white text-blue-900 px-4 py-2 rounded-lg">Mijn project bekijken</a>
+</section>
+<section class="bg-white text-slate-800 rounded-lg p-5 mb-6">
+<h2 class="text-2xl font-bold mb-3">Over mij</h2>
+<img src="images/IMG_1564.PNG" width="180" height="180" alt="Mijn profielfoto" class="size-32 object-cover rounded-full mb-4">
+<p>Ik leer werken met Windows, Linux, netwerken en programmeren.</p>
+</section>
+<section class="bg-white text-slate-800 rounded-lg p-5">
+<h2 class="text-2xl font-bold mb-4">Mijn inspiratie</h2>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<img src="images/sfeerbeeld_it_1.jpg" width="600" height="400" alt="Computer" class="w-full aspect-video object-cover rounded-lg">
+<img src="images/sfeerbeeld_it_2.jpg" width="600" height="400" alt="Netwerkkabels" class="w-full aspect-video object-cover rounded-lg">
+<img src="images/sfeerbeeld_it_3.jpg" width="600" height="400" alt="Laptop met programmeercode" class="w-full aspect-video object-cover rounded-lg">
+</div>
+</section></main>
+<footer class="border-t border-sky-400 py-5 text-center">&copy; 2026 Sarkis</footer>
+</div>
+</body>
+</html>
